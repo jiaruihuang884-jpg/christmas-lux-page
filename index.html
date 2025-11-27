@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 奢华祖母绿圣诞盛宴 🌟</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="christmas-scene">
+        <header class="header">
+            <h1>The Golden Yuletide Ball</h1>
+            <p>A Night of Emerald and Gold Splendor</p>
+        </header>
+
+<div id="central-card" class="interactive-card glow-effect">
+                <h2 class="card-title">✨ 您的圣诞邀请函 ✨</h2>
+                <p>点击下方按钮，点亮圣诞奇迹。</p>
+                
+               <div id="christmas-tree" class="christmas-tree">
+    <div class="tree-body"></div>
+    <div class="tree-star"></div>
+</div>
+                
+                <button id="activate-btn" class="gold-button interactive-glow">
+                    开启盛典
+                </button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Grand Noel Collection</p>
+        </footer>
+    </div>
+
+    <script>
+        // 简单的JS交互，用于切换状态
+        document.getElementById('activate-btn').onclick = function() {
+            const card = document.getElementById('central-card');
+            const button = this;
+
+            // 切换状态类，触发CSS状态样式变化
+            card.classList.toggle('activated');
+
+            if (card.classList.contains('activated')) {
+                button.textContent = '盛典已开启';
+                button.disabled = true;
+                // 模拟电影感提示
+                document.querySelector('.card-title').textContent = '🌟 奇迹已然降临 🌟';
+            } else {
+                button.textContent = '开启盛典';
+                button.disabled = false;
+                document.querySelector('.card-title').textContent = '✨ 您的圣诞邀请函 ✨';
+            }
+        };
+    </script>
+</body>
+</html>
